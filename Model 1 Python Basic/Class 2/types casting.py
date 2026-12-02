@@ -73,18 +73,25 @@ salary = 2500
 salary = bool(salary)
 print(type(salary))
 print(salary)
-'''
+
 
 # INT => BOOL
 
-salary = 0
+salary = 40000
 print(salary)
 print(type(salary))
 salary = bool(salary)
 print(type(salary))
 print(salary)
 
+'''
+attendance = 120
+print('attendance Type:',type(attendance))
+print(str(attendance))
 
+
+attendance = str(attendance)
+print('attendance Type:',type(attendance))
 
 # salary_int = int(input("salary"))
 # print('Salary:',salary_int)
