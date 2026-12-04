@@ -1,6 +1,6 @@
 
 # # STINGS => INT / FLOAT / COMPLEX / BOOL
-'''
+
 age = input('what is your age? ')
 print(type(age))
 
@@ -84,7 +84,7 @@ salary = bool(salary)
 print(type(salary))
 print(salary)
 
-'''
+
 attendance = 120
 print('attendance Type:',type(attendance))
 print(str(attendance))
